@@ -1,0 +1,8 @@
+cpu,runtime,build,tables,backend,strategy,position,depth,calls,median_s,mcalls_per_s,min_s,max_s,chk
+Intel(R) Xeon(R) Processor @ 2.30GHz,.NET 8.0.34,jit,unsafe,naive-loop,micro-queen,random,0,16384000,0.2035,80.51,0.2031,0.3496,0
+Intel(R) Xeon(R) Processor @ 2.30GHz,.NET 8.0.34,jit,unsafe,classical-ray,micro-queen,random,0,65536000,0.3166,206.97,0.3126,0.3771,0
+Intel(R) Xeon(R) Processor @ 2.30GHz,.NET 8.0.34,jit,unsafe,rotated,micro-queen,random,0,65536000,0.2603,251.80,0.2599,0.3749,0
+Intel(R) Xeon(R) Processor @ 2.30GHz,.NET 8.0.34,jit,unsafe,kogge-stone,micro-queen,random,0,65536000,0.5741,114.15,0.5676,0.6763,0
+Intel(R) Xeon(R) Processor @ 2.30GHz,.NET 8.0.34,jit,unsafe,hyperbola,micro-queen,random,0,65536000,0.2419,270.97,0.2416,0.3750,0
+Intel(R) Xeon(R) Processor @ 2.30GHz,.NET 8.0.34,jit,unsafe,magic,micro-queen,random,0,65536000,0.1525,429.73,0.1490,0.2988,0
+Intel(R) Xeon(R) Processor @ 2.30GHz,.NET 8.0.34,jit,unsafe,pext,micro-queen,random,0,65536000,0.1087,602.93,0.1086,0.2613,0

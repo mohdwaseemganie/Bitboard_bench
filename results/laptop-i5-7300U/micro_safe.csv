@@ -1,0 +1,8 @@
+cpu,runtime,build,tables,backend,strategy,position,depth,calls,median_s,mcalls_per_s,min_s,max_s,chk
+Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,.NET 8.0.34,jit,safe,naive-loop,micro-queen,random,0,16384000,0.8882,18.45,0.8864,0.8911,0
+Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,.NET 8.0.34,jit,safe,classical-ray,micro-queen,random,0,65536000,2.2493,29.14,2.2478,2.2540,0
+Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,.NET 8.0.34,jit,safe,rotated,micro-queen,random,0,65536000,1.2464,52.58,1.2384,1.3104,0
+Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,.NET 8.0.34,jit,safe,kogge-stone,micro-queen,random,0,65536000,0.9026,72.61,0.9021,0.9763,0
+Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,.NET 8.0.34,jit,safe,hyperbola,micro-queen,random,0,65536000,0.6662,98.37,0.6661,0.7751,0
+Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,.NET 8.0.34,jit,safe,magic,micro-queen,random,0,65536000,1.2114,54.10,1.2083,1.2774,0
+Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,.NET 8.0.34,jit,safe,pext,micro-queen,random,0,65536000,0.7876,83.21,0.7853,0.8794,0
